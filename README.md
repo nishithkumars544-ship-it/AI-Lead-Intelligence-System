@@ -39,12 +39,13 @@ mvn spring-boot:run
 cd frontend
 npm install
 npm run dev
-```
+``
+## 🚀 Live Demo
 
-## URLs
-- Frontend: http://localhost:5173
-- Backend: http://localhost:8080
-- Swagger: http://localhost:8080/swagger-ui.html
+**LeadPulse AI – AI Lead Intelligence System**
+
+🔗 **GitHub Repository:** https://github.com/nishithkumars544-ship-it/AI-Lead-Intelligence-System
+
 
 ## Author
 Nishithkumar S
